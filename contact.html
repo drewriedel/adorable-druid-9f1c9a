@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YIA YIA'S CHOCOLATES</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="site-banner">
+      <div class="banner-content">
+        <div class="logo-container">
+          <img
+            src="images/yiayialogo.png"
+            alt="Yia Yia's Chocolates Logo"
+            class="logo"
+          />
+          <h1>YIA YIA'S CHOCOLATES</h1>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Chocolates</a></li>
+            <li><a href="contact.html">About Us</a></li>
+            <!-- <li><a href="login.html">Online Shop Coming Soon!</a></li>
+            <li><a href="login.html">Checkout</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="login.html">Logout</a></li> -->
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <h2>Welcome to Yia Yia's … we're so glad you're here!</h2>
+        <p>
+          <em
+            >Yia Yia's Chocolates is home of the peanut butter sponge candy. We
+            make a wide variety of chocolates!</em
+          >
+        </p>
+        <p><strong> EST. 1987</strong></p>
+        <br />
+      </div>
+      <h3>About Yia Yia's Chocolates</h3>
+      <section class="about-highlights">
+        <div class="highlight">
+          <img
+            src="images/storefront.png"
+            alt="Our Ingredients"
+            class="circle-image"
+          />
+          <h3>Our Ingredients</h3>
+          <p>
+            We believe that the key to making delicious chocolate lies in using
+            only the best ingredients. That's why we source only the finest
+            cocoa beans and other high-quality ingredients from around the
+            world. We're committed to using sustainable and ethical practices in
+            every step of our chocolate-making process.
+          </p>
+        </div>
+        <div class="highlight">
+          <img src="images/cliff.png" alt="Our History" class="circle-image" />
+          <h3>Our History</h3>
+          <p>
+            Yia Yia's Chocolates has been creating delicious chocolate treats
+            for over 36 years. Our founder, chocolate enthusiast Cliff Schultz,
+            started the business out of his home kitchen and has since grown it
+            into a successful chocolate-making enterprise. We continue to honor
+            his legacy by using the same dedication and passion for chocolate in
+            every product we make.
+          </p>
+        </div>
+        <div class="highlight">
+          <img
+            src="images/libby.png"
+            alt="Our Craftsmanship"
+            class="circle-image"
+          />
+          <h3>Our Craftsmanship</h3>
+          <p>
+            At Yia Yia's Chocolates, we take great pride in our craftsmanship.
+            From the way we roast our cocoa beans to the final touches on each
+            chocolate bar, we pay close attention to detail to ensure that every
+            product we make is of the highest quality. Our chocolates are
+            handcrafted in small batches to ensure freshness and flavor.
+          </p>
+        </div>
+      </section>
+
+      <div class="contact-map-wrapper">
+        <div class="contact-section">
+          <!-- This is the contact form -->
+          <h4>Contact Us!</h4>
+          <p>Reach out to us with questions, orders, or inquiries.</p>
+          <form action="submit_contact_form.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required />
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+            <label for="phone">Phone (optional):</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="(123) 456-7890"
+            />
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            <div class="form-buttons">
+              <button type="submit">Send</button>
+              <button type="reset">Clear</button>
+              <button
+                type="button"
+                onclick="alert('Our store hours are:\nMon-Fri: 10am - 6pm\nSat: 11am - 4pm\nSun: Closed');"
+              >
+                View Store Hours
+              </button>
+            </div>
+          </form>
+          <p class="contact-info">
+            For phone inquiries, call us at <strong>(716) 656-9585</strong> or
+            email
+            <a href="mailto:info@yiayiaschocolates.com"
+              >info@yiayiaschocolates.com</a
+            >.
+          </p>
+        </div>
+
+        <div class="map-container">
+          <h3>Visit Us In Person!</h3>
+          <p>3100 Transit Road, West Seneca, New York 14224, United States</p>
+          <iframe
+            src="https://www.google.com/maps?q=3100+Transit+Road,+West+Seneca,+New+York+14224&output=embed"
+            width="100"
+            height="300"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <a href="https://www.facebook.com/yiayiaschocolate/" target="_blank">
+          <img
+            src="images/facebook.png"
+            alt="Facebook"
+            width="25"
+            height="25"
+          />
+        </a>
+        <p>&copy; 1987 Yia Yia's Chocolates - All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
